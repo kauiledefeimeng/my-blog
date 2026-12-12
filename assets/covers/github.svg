@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bdd3eb"/>
+      <stop offset=".55" stop-color="#dce4f1"/>
+      <stop offset="1" stop-color="#cfd9e7"/>
+    </linearGradient>
+    <filter id="b"><feGaussianBlur stdDeviation="45"/></filter>
+  </defs>
+  <rect width="1200" height="760" fill="url(#a)"/>
+  <circle cx="940" cy="178" r="170" fill="#eef6ff" opacity=".75" filter="url(#b)"/>
+  <g opacity=".84">
+    <path d="M0 602c220-146 444-128 664 7 150 91 309 91 536-30v181H0Z" fill="#7091b6" opacity=".38"/>
+    <path d="M0 675c235-101 419-73 585 0 164 72 321 72 615-40v125H0Z" fill="#54789f" opacity=".44"/>
+  </g>
+  <g transform="translate(510 160)" fill="#fff" opacity=".7">
+    <circle cx="90" cy="85" r="62" fill="none" stroke="#4d759e" stroke-width="16"/>
+    <circle cx="310" cy="85" r="62" fill="none" stroke="#4d759e" stroke-width="16"/>
+    <circle cx="200" cy="285" r="62" fill="none" stroke="#4d759e" stroke-width="16"/>
+    <path d="M151 88h97M129 135l48 95M271 135l-48 95" fill="none" stroke="#4d759e" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g fill="#fff" opacity=".65">
+    <circle cx="213" cy="176" r="8"/>
+    <circle cx="997" cy="328" r="6"/>
+    <circle cx="1092" cy="287" r="4"/>
+  </g>
+</svg>

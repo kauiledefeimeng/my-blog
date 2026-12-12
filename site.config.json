@@ -1,0 +1,26 @@
+{
+  "title": "moonwithsand",
+  "subtitle": "",
+  "description": "moonwithsand 的个人博客。",
+  "author": "怀止",
+  "avatar": "/assets/avatar.svg",
+  "hero": "/assets/hero.svg",
+  "location": "在地球某个角落",
+  "email": "hz12311231@gmil.com",
+  "footer": "保持好奇，持续记录。",
+  "license": "CC BY-NC-SA 4.0",
+  "basePath": "",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/kuailedefeimeng",
+      "icon": "github"
+    },
+    {
+      "label": "邮箱",
+      "url": "mailto:hz12311231@gmil.com",
+      "icon": "mail"
+    }
+  ]
+}
+
