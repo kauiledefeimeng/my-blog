@@ -4,7 +4,7 @@ date: 2026-12-12
 description: "第一篇文章。聊聊为什么要留一块自己的地方，以及这个博客接下来会写些什么。"
 tags: ["随笔", "开始"]
 cover: "/assets/covers/hello.svg"
-pinned: true
+pinned: false
 draft: false
 ---
 
