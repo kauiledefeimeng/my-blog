@@ -15,7 +15,7 @@ description: 认识这个博客，也认识屏幕另一边的我。
 
 ## 联系我
 
-你可以通过 [GitHub](https://github.com/kuailedefeimeng) 或邮箱 `hz12311231@gmil.com` 找到我。
+你可以通过 [GitHub](https://github.com/kauiledefeimeng) 或邮箱 `hz12311231@gmail.com` 找到我。
 
 > 愿你今天也能遇见一点新鲜、有趣，或者仅仅让人安心的事物。
 
